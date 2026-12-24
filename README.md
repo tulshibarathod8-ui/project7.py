@@ -57,11 +57,10 @@ If-Else Statements
 
 
 The journal.txt file is automatically created when the first journal entry is added.
+## Project Output
 
-### Project Output
+### Screenshot 1
+![Screenshot 1](3.png)
 
-    Screenshot 1
-    ![Screenshot 1](3.png)
-
-    Screenshot 2
-    ![Screenshot 2](4.png)
+### Screenshot 2
+![Screenshot 2](4.png)
